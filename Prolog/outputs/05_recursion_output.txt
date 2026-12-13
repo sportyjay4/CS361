@@ -1,0 +1,40 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 05_recursion.pl
+Status: Expected results - pending verification
+
+Query: factorial(0, R).
+Expected: R = 1
+
+Query: factorial(4, R).
+Expected: R = 24
+
+Query: factorial(5, R).
+Expected: R = 120
+
+Query: factorial(-1, R).
+Expected: false
+
+Query: fib(0, R).
+Expected: R = 0
+
+Query: fib(1, R).
+Expected: R = 1
+
+Query: fib(6, R).
+Expected: R = 8
+
+Query: fib(10, R).
+Expected: R = 55
+
+Query: sumN(10, R).
+Expected: R = 55
+
+Query: sumN_recursive(10, R).
+Expected: R = 55
+
+Query: sumN_recursive(0, R).
+Expected: R = 0
+
+Query: sumN_recursive(5, R).
+Expected: R = 15
