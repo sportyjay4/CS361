@@ -1,0 +1,46 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 04_mathematics.pl
+Status: Expected results - pending verification
+
+Query: perimeterrectangle(5, 3, P).
+Expected: P = 16
+
+Query: arearectangle(5, 3, A).
+Expected: A = 15
+
+Query: perimetercircle(5, P).
+Expected: P approximately 31.4159
+
+Query: areadisk(5, A).
+Expected: A approximately 78.5398
+
+Query: square_root(25, R).
+Expected: R = 5.0
+
+Query: sine(pi/2, R).
+Expected: R = 1.0
+
+Query: cosine(0, R).
+Expected: R = 1.0
+
+Query: tangent(0, R).
+Expected: R = 0.0
+
+Query: natural_log(1, R).
+Expected: R = 0.0
+
+Query: exponential(1, R).
+Expected: R approximately 2.71828
+
+Query: degrees(pi, D).
+Expected: D = 180.0
+
+Query: degreesToFahrenheit(0, F).
+Expected: F = 32
+
+Query: degreesToFahrenheit(100, F).
+Expected: F = 212
+
+Query: degreesToFahrenheit(-40, F).
+Expected: F = -40
