@@ -1,107 +1,123 @@
-# CS361 - Standard ML (SML)
+# CS 361 - Programming Languages
 
-**Student:** Jaydautt Shastri  
-**Course:** CS361 - Programming Languages  
-**Professor:** Christelle Scharff  
-**University:** Pace University  
-**Semester:** Fall 2026  
+## Student Information
 
-## Overview
+- **Name:** Jaydautt Shastri
+- **University:** Pace University
+- **Course:** CS 361 - Programming Languages
+- **Professor:** Dr. Christelle Scharff
+- **Semester:** Fall 2026
 
-This repository contains Standard ML (SML) programs,
-class notes, lecture examples, exercises, and practice
-questions for CS361 - Programming Languages.
+## Repository Overview
 
-The purpose of this repository is to practice functional
-programming and understand the fundamental concepts of SML.
+This repository contains my programming assignments, lecture examples, exercises, and testing materials for CS 361. It focuses on two programming languages: Standard ML (SML) and Prolog.
 
-## Topics Covered
+The purpose of this repository is to demonstrate my understanding of functional programming and logic programming through practical examples.
 
-- Basic data types and expressions
-- Function definitions
-- Recursive functions
-- Tuples and lists
-- List operations
-- Pattern matching
-- Higher-order functions
-- Map and apply functions
-- Curried functions
-- Custom datatypes
-- Binary trees and tree traversals
+## Standard ML (SML)
 
-## Repository Structure
+Standard ML is a functional programming language that supports recursion, pattern matching, strong typing, and higher-order functions.
 
 | File | Description |
 |---|---|
-| 01_basics.sml | Basic types, expressions, and functions |
-| 02_recursion.sml | Factorial, Fibonacci, GCD, and recursion |
-| 03_tuples_lists.sml | Tuples, lists, and list operations |
-| 04_list_functions.sml | Recursive list processing functions |
-| 05_pattern_matching.sml | Functions using pattern matching |
-| 06_higher_order.sml | Map, apply, and curried functions |
-| 07_datatypes.sml | Custom datatypes and natural numbers |
-| 08_binary_trees.sml | Binary trees, lookup, and traversals |
-| 09_exercises.sml | Solutions to SML lecture exercises |
-| 10_class_notes.sml | In-class examples and exercises |
-| 11_review_questions.sml | Additional review and practice |
+| 01_basics.sml | Basic SML operations |
+| 02_recursion.sml | Recursive functions |
+| 03_tuples_lists.sml | Tuples and lists |
+| 04_list_functions.sml | List operations |
+| 05_pattern_matching.sml | Pattern matching |
+| 06_higher_order.sml | Higher-order functions |
+| 07_datatypes.sml | Custom datatypes |
+| 08_binary_trees.sml | Binary tree operations |
+| 09_exercises.sml | Programming exercises |
+| 10_class_notes.sml | Classroom examples |
+| 11_review_questions.sml | Review questions |
 
-## How to Run
+### SML Testing
 
-The programs can be executed using Standard ML of New
-Jersey (SML/NJ).
+The SML programs were tested using SOSML. Testing materials and results are available in the main outputs folder.
 
-Start the SML interpreter:
+Online compiler: https://sosml.org/editor
 
-```bash
-sml
-```
+## Prolog
 
-Load an SML file:
+Prolog is a logic programming language based on facts, rules, predicates, and queries. It uses unification and backtracking to find solutions.
 
-```sml
-use "01_basics.sml";
-```
+All Prolog programs are located in the Prolog folder.
 
-Each file contains function definitions and test cases.
+| File | Description |
+|---|---|
+| 01_basics.pl | Facts, rules, and queries |
+| 02_family_relations.pl | Family relationships |
+| 03_operators.pl | Arithmetic and comparison operators |
+| 04_mathematics.pl | Mathematical calculations |
+| 05_recursion.pl | Factorial, Fibonacci, and summation |
+| 06_backtracking.pl | Unification and backtracking |
+| 07_lists.pl | List operations and predicates |
+| 08_sorting.pl | Bubble sort and insertion sort |
+| 09_exercises.pl | Additional exercises and logic examples |
 
-## Learning Objectives
+### Prolog Testing
 
-- Understand functional programming concepts.
-- Implement recursive functions.
-- Work with tuples and lists.
-- Understand type inference and pattern matching.
-- Implement higher-order and curried functions.
-- Create custom datatypes and binary trees.
+Testing materials are available in the Prolog/outputs folder.
 
-## Execution Results
+The test cases cover:
 
-All 11 SML programs have been successfully executed
-and tested using the SOSML online interpreter.
+- Successful and unsuccessful queries
+- Arithmetic calculations
+- Variable binding
+- Multiple solutions
+- Recursive predicates
+- Empty lists
+- Negative numbers
+- Duplicate elements
+- Sorting algorithms
+- Boundary cases
 
-The execution results are stored in the separate
-`outputs/` folder. Each source code file has a
-corresponding text file containing its execution output.
+Output files contain expected results and verified results where testing has been completed.
 
-Some Fibonacci test cases were changed from fib(27)
-to fib(15) to reduce execution time in the online
-interpreter without modifying the original functions.
+Online compiler: https://swish.swi-prolog.org/
 
-- Total SML programs: 11
-- Successfully executed: 11
-- Execution output files: 11
-- Interpreter: SOSML
+## How to Run the Programs
 
-Online interpreter: https://sosml.org/
+### SML
+
+1. Open the SOSML online editor.
+2. Copy the contents of an SML source file.
+3. Execute the program.
+4. Compare the results with the corresponding output file.
+
+### Prolog
+
+1. Open the SWISH online editor.
+2. Copy the contents of a Prolog source file.
+3. Enter a query in the query section.
+4. Click Run.
+5. Compare the results with the corresponding output file.
+
+## Learning Outcomes
+
+Through these assignments, I developed a better understanding of:
+
+- Functional programming
+- Logic programming
+- Recursion
+- Pattern matching
+- Higher-order functions
+- Data structures
+- Facts, rules, and predicates
+- Unification and backtracking
+- Program testing and debugging
 
 ## References
 
-- CS361 SML Lecture Slides
-- CS361 SML Exercises
-- In-class programming examples
-- Standard ML of New Jersey Documentation
+- CS 361 lecture slides and course materials
+- Dr. Christelle Scharff
+- SOSML: https://sosml.org/
+- SWI-Prolog: https://www.swi-prolog.org/
+- SWISH: https://swish.swi-prolog.org/
 
 ## Author
 
 Jaydautt Shastri  
-Computer Science  
-Pace University
+Pace University  
+Fall 2026
