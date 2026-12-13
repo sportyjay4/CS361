@@ -1,0 +1,46 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 09_exercises.pl
+Status: Expected results - pending verification
+
+Query: f(1, R).
+Expected: R = 1
+
+Query: f(2, R).
+Expected: R = 5
+
+Query: f(0, R).
+Expected: R = 5
+
+Query: f(-5, R).
+Expected: R = 5
+
+Query: mortal(socrates).
+Expected: true
+
+Query: mortal(plato).
+Expected: true
+
+Query: mortal(unknown).
+Expected: false
+
+Query: mortal(X).
+Expected:
+X = socrates
+X = plato
+X = aristotle
+
+Query: g(victoria, george5).
+Expected: true
+
+Query: g(george5, elizabeth2).
+Expected: true
+
+Query: g(victoria, X).
+Expected: X = george5
+
+Query: a.
+Expected: true
+
+Query: c.
+Expected: true
