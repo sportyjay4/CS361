@@ -1,0 +1,37 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 08_sorting.pl
+Status: Expected results - pending verification
+
+Query: bsort([5,2,3,1], R).
+Expected: R = [1,2,3,5]
+
+Query: bsort([1,2,3,4], R).
+Expected: R = [1,2,3,4]
+
+Query: bsort([4,3,2,1], R).
+Expected: R = [1,2,3,4]
+
+Query: bsort([], R).
+Expected: R = []
+
+Query: bsort([5], R).
+Expected: R = [5]
+
+Query: bsort([3,1,3,2], R).
+Expected: R = [1,2,3,3]
+
+Query: bsort([-2,5,0,-1], R).
+Expected: R = [-2,-1,0,5]
+
+Query: isort([5,2,3,1], R).
+Expected: R = [1,2,3,5]
+
+Query: isort([], R).
+Expected: R = []
+
+Query: isort([3,3,1,2], R).
+Expected: R = [1,2,3,3]
+
+Query: isort([-5,2,0], R).
+Expected: R = [-5,0,2]
