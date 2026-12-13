@@ -1,0 +1,39 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 06_backtracking.pl
+Status: Expected results - pending verification
+
+Query: talkswith(bob, allen).
+Expected: false
+
+Query: talkswith(bob, mary).
+Expected: true
+
+Query: talkswith(mary, allen).
+Expected: true
+
+Query: talkswith(john, sue).
+Expected: true
+
+Query: talkswith(bob, bob).
+Expected: false
+
+Query: talkswith(Who, allen).
+Expected: Who = mary
+
+Query: speaks(mary, L).
+Expected:
+L = english
+L = russian
+
+Query: common_language(bob, mary, L).
+Expected: L = english
+
+Query: common_language(mary, allen, L).
+Expected: L = russian
+
+Query: X = hello.
+Expected: X = hello
+
+Query: person(X, 21) = person(john, Y).
+Expected: X = john, Y = 21
