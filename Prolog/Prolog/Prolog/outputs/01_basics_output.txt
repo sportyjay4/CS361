@@ -1,0 +1,36 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 01_basics.pl
+Testing Environment: SWISH (SWI-Prolog)
+
+Test 1: Checking an existing fact
+Query: likes(john, mary).
+Output: true
+
+Test 2: Finding multiple solutions
+Query: likes(mary, X).
+Output:
+X = sue
+X = tom
+
+Test 3: Checking a nonexistent fact
+Query: likes(john, tom).
+Output: false
+
+Test 4: Finding a person using a variable
+Query: likes(X, mary).
+Output: X = john
+
+Test 5: Testing mutual likes
+Query: mutual_likes(john, mary).
+Output: false
+
+Test 6: Testing an additional rule
+Query: likes_someone(mary).
+Output: true
+
+Conclusion:
+All six tests returned the expected results.
+The program successfully demonstrates facts,
+rules, variable binding, multiple solutions,
+and successful and unsuccessful queries.
