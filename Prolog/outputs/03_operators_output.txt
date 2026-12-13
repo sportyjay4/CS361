@@ -1,0 +1,57 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 03_operators.pl
+Testing Environment: SWISH (SWI-Prolog)
+Status: Expected results - pending verification
+
+Query: addition(5, 3, R).
+Expected: R = 8
+
+Query: subtraction(10, 4, R).
+Expected: R = 6
+
+Query: multiplication(6, 7, R).
+Expected: R = 42
+
+Query: division(20, 4, R).
+Expected: R = 5
+
+Query: remainder(17, 5, R).
+Expected: R = 2
+
+Query: power(2, 3, R).
+Expected: R = 8
+
+Query: test1.
+Expected: true
+
+Query: test2.
+Expected: false
+
+Query: test3.
+Expected: false
+
+Query: test4.
+Expected: true
+
+Query: test5.
+Expected: true
+
+Query: test6.
+Expected: false
+
+Query: test7.
+Expected: false
+
+Query: test8.
+Expected: true
+
+Query: test9.
+Expected: true
+
+Query: test10.
+Expected: true
+
+Purpose:
+Demonstrate arithmetic operations, unification,
+arithmetic equality, term identity and inequality.
