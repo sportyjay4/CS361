@@ -1,0 +1,55 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 07_lists.pl
+Status: Expected results - pending verification
+
+Query: member1(2, [1,2,3]).
+Expected: true
+
+Query: member1(5, [1,2,3]).
+Expected: false
+
+Query: member1(1, []).
+Expected: false
+
+Query: append1([1,2], [3,4], R).
+Expected: R = [1,2,3,4]
+
+Query: append1([], [1,2], R).
+Expected: R = [1,2]
+
+Query: length1([1,2,3,4], N).
+Expected: N = 4
+
+Query: length1([], N).
+Expected: N = 0
+
+Query: reverse1([1,2,3], R).
+Expected: R = [3,2,1]
+
+Query: reverse1([], R).
+Expected: R = []
+
+Query: sumlist1([1,2,3,4], S).
+Expected: S = 10
+
+Query: sumlist1([], S).
+Expected: S = 0
+
+Query: doubleAll([1,2,3], R).
+Expected: R = [2,4,6]
+
+Query: doubleAll([-2,0,5], R).
+Expected: R = [-4,0,10]
+
+Query: doubleAll([], R).
+Expected: R = []
+
+Query: first([10,20,30], X).
+Expected: X = 10
+
+Query: rest([10,20,30], X).
+Expected: X = [20,30]
+
+Query: sort([3,1,2,1], R).
+Expected: R = [1,2,3]
