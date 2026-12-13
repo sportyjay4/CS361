@@ -1,0 +1,44 @@
+CS 361 - Programming Languages
+Author: Jaydautt Shastri
+Program: 02_family_relations.pl
+Testing Environment: SWISH (SWI-Prolog)
+
+Test 1: Father relationship
+Query: father(john, paul).
+Output: true
+
+Test 2: Brother relationship
+Query: brother(paul, bill).
+Output: true
+
+Test 3: Invalid brother relationship
+Query: brother(paul, paul).
+Output: false
+
+Test 4: Cousin relationship
+Query: cousin(david, michael).
+Output: true
+
+Test 5: Grandson relationship
+Query: grandson(david, john).
+Output: true
+
+Test 6: Recursive descendent relationship
+Query: descendent(james, john).
+Output: true
+
+Test 7: Invalid descendent relationship
+Query: descendent(john, james).
+Output: false
+
+Test 8: Multiple solutions
+Query: father(john, X).
+Output:
+X = paul
+X = bill
+
+Conclusion:
+All eight tests returned the expected results.
+The program successfully demonstrates family
+relationships, facts, rules, recursion,
+variable binding and multiple solutions.
